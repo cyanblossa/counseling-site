@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ja" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; script-src 'self' file:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="robots" content="noindex, nofollow, noimageindex">
+  <title>こころとことばの相談室 オリーブノキ</title>
+  <meta name="description" content="「こころとことばの相談室 オリーブノキ」は、心理相談とことば・コミュニケーションの支援を想定したWeb制作実績紹介用のデモサイトです。対面・オンライン相談に対応したサイト構成をご覧いただけます。">
+  <link rel="icon" href="images/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png?v=2">
+  <link rel="stylesheet" href="header.css">
+  <script src="header.js" defer></script>
+  <script src="booking-holidays.js" defer></script>
+  <script src="booking.js" defer></script>
+  <script src="contact.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script src="back-to-top.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="#top"><span class="brand-ja">こころとことばの相談室 オリーブノキ</span><span class="brand-en" lang="en">Counseling Room</span></a>
+    <nav class="desktop-nav" aria-label="メインナビゲーション">
+      <a href="#consultation">ご相談内容</a>
+      <a href="#profile">プロフィール</a>
+      <a href="#guide">ご利用案内</a>
+      <a href="#faq">よくあるご質問</a>
+    </nav>
+    <a class="booking desktop-booking" href="#contact">ご予約・お問い合わせ</a>
+    <button class="line-booking" type="button" disabled aria-label="LINEで予約（リンク未設定）" title="LINE予約のリンクは未設定です">
+      <img src="images/line.svg" width="40" height="40" alt="">
+      <span class="desktop-label">LINEで予約</span><span class="mobile-label">予約</span>
+    </button>
+    <button class="toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="toggle-label">MENU</span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="メインナビゲーション" hidden>
+    <div class="menu-items">
+      <a href="#top">トップ</a>
+      <a href="#consultation">ご相談内容</a>
+      <a href="#profile">プロフィール</a>
+      <a href="#guide">ご利用案内</a>
+      <a href="#faq">よくあるご質問</a>
+    </div>
+    <a class="booking menu-booking" href="#contact">ご予約・お問い合わせ</a>
+  </nav>
+</header>
+<p class="site-demo-notice">本サイトはWeb制作実績紹介用のデモサイトです。<br class="small-only">実際のご予約・ご相談は承っておりません。</p>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-intro">
+        <p>大阪府〇〇市を拠点にオンラインでも対応</p>
+        <h1 id="hero-title">こころとことばに<br>そっと寄り添う</h1>
+      </div>
+      <img class="hero-image" src="images/hero-800.webp" srcset="images/hero-480.webp 480w, images/hero-640.webp 640w, images/hero-800.webp 800w" sizes="(max-width: 540px) 100vw, (max-width: 900px) 540px, (max-width: 1100px) 63vw, (min-width: 1230.769px) 800px, 65vw" fetchpriority="high" width="800" height="533" alt="">
+      <div class="hero-action">
+        <p>日々の悩みや不安、ことばに関するお困りごと。<br>専門的な知識と経験をもとに、<br>あなたらしく歩むためのお手伝いをします。</p>
+        <a class="site-button hero-button" href="#contact">ご相談・ご予約はこちら<span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="worries content-section" aria-labelledby="worries-title">
+    <div class="section-inner">
+      <h2 id="worries-title" class="section-title"><span lang="en">WORRIES</span>こんなお悩みは<br class="small-only">ありませんか？</h2>
+      <div class="worry-cards">
+        <article class="worry-card">
+          <div class="worry-icon"><img loading="lazy" decoding="async" src="images/worry-icon-1.webp" width="109" height="80" alt=""></div>
+          <h3>こころの悩み</h3>
+          <ul class="leaf-list leaf-bullets">
+            <li>不安や気分の落ち込みがある</li>
+            <li>人間関係に悩んでいる</li>
+            <li>自分の気持ちが整理できない</li>
+          </ul>
+        </article>
+        <article class="worry-card">
+          <div class="worry-icon"><img loading="lazy" decoding="async" src="images/worry-icon-2.webp" width="109" height="80" alt=""></div>
+          <h3>ことばの悩み</h3>
+          <ul class="leaf-list leaf-bullets">
+            <li>お子さまのことばの発達が気になる</li>
+            <li>発音や吃音に悩んでいる</li>
+            <li>コミュニケーションに困りごとがある</li>
+          </ul>
+        </article>
+      </div>
+      <p class="worry-note"><span class="worry-note-lead">一人で抱え込まず、<br class="small-only">まずはお気軽にご相談ください。</span><br>一人ひとりのお悩みやペースに合わせて、<br class="small-only">丁寧にサポートいたします。</p>
+    </div>
+  </section>
+
+  <section id="consultation" class="consultation content-section" aria-labelledby="consultation-title">
+    <div class="section-inner">
+      <h2 id="consultation-title" class="section-title"><span lang="en">SERVICE</span>ご相談内容</h2>
+      <div class="service-intro">
+        <p class="section-lead">こころとことば、<br class="small-only">両方の専門性を生かして。</p>
+        <p>臨床心理士・公認心理師・言語聴覚士<br class="small-only">としての専門的な知識と経験をもとに、<br>お子さまからご高齢の方まで、<br class="small-only">一人ひとりに寄り添った支援を行います。</p>
+      </div>
+      <div class="service-cards">
+        <div class="service-art"><img loading="lazy" decoding="async" src="images/decoration.png" width="360" height="540" alt=""></div>
+        <article class="service-card psychology">
+          <div class="service-description">
+            <h3 class="script-title"><span class="script-accent" lang="en" aria-hidden="true">Counseling</span><span class="service-title-marker">心理相談</span><span class="service-subtitle">（カウンセリング）</span></h3>
+            <div class="service-copy">
+              <p>丁寧な対話を通じて、<span class="service-emphasis">ご自身の気持ちや考えを整理する</span>お手伝いをします。</p>
+              <div class="service-art-small"><img loading="lazy" decoding="async" src="images/decoration.png" width="360" height="540" alt=""></div>
+            </div>
+            <p>不安や気分の落ち込み、対人関係の悩みなどについて、一人ひとりのペースを大切にしながらこころや感情の整理をサポートします。</p>
+          </div>
+          <div class="service-support">
+            <h4>主な支援内容</h4>
+            <ul class="leaf-bullets" role="list"><li>気持ちや考えの整理</li><li>自分自身への理解を深めるサポート</li><li>ストレスへの対処方法の検討</li><li>日常生活や人間関係における関わり方の検討</li></ul>
+          </div>
+        </article>
+        <article class="service-card communication">
+          <div class="service-description">
+            <h3 class="script-title"><span class="script-accent" lang="en" aria-hidden="true">Communication</span><span class="service-title-marker">ことば・</span><br><span class="service-title-marker service-title-marker--wide"><span class="service-title-word">コミュニケーション</span><wbr><span class="service-title-word">の支援</span></span><span class="service-subtitle">（言語聴覚療法・言語相談）</span></h3>
+            <div class="service-copy">
+              <p>言語聴覚士としての専門的な知識と経験をもとに、<br><strong class="service-emphasis">「話す・聞く・伝える」力</strong>をサポートします。</p>
+              <div class="service-art-small"><img loading="lazy" decoding="async" src="images/decoration.png" width="360" height="540" alt=""></div>
+            </div>
+          </div>
+          <div class="service-support">
+            <h4>主な支援内容</h4>
+            <ul class="leaf-bullets" role="list"><li>発音（構音）やことばの発達に関する支援</li><li>吃音（きつおん）や失語症への支援</li><li>ことばやコミュニケーション能力の評価・練習</li><li>コミュニケーションを取りやすくするための環境調整</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="profile" class="profile content-section" aria-labelledby="profile-title">
+    <div class="section-inner">
+      <h2 id="profile-title" class="section-title"><span lang="en">PROFILE</span>カウンセラー紹介</h2>
+      <div class="profile-grid">
+        <figure class="profile-person">
+          <img loading="lazy" decoding="async" src="images/profile.png" width="400" height="438" alt="">
+          <figcaption><span>カウンセラー</span><strong>南山 ひろし</strong><span lang="en">Hiroshi Minamiyama</span><small class="profile-name-note">※掲載氏名は架空のものです。</small></figcaption>
+        </figure>
+        <div class="profile-message">
+          <h3 class="script-title"><span class="script-accent" lang="en" aria-hidden="true">Message</span>一人ひとりのペースに<br>寄り添う支援を</h3>
+          <p>これまで<span class="profile-emphasis profile-phrase">約20年間</span>、病院や児童精神科、福祉施設などで、お子さまからご高齢の方まで、ことばの発達やこころのケア、コミュニケーションの支援に携わってきました。</p>
+          <p>その経験を通じて病院や公的機関の枠組みを超え、<span class="profile-emphasis"><span class="profile-phrase">一人ひとり</span>のペースに寄り添った継続的なサポート</span>を行いたいという思いから、この相談室を開設いたしました。</p>
+          <p>専門的な経験と知識を生かしながら丁寧な対話を<span class="profile-phrase">大切にし、</span>皆さまのお悩みに<span class="profile-phrase">寄り添ってまいります。</span></p>
+        </div>
+      </div>
+      <div class="profile-stats">
+        <div class="stat-primary"><h3>これまでの相談・訓練実績</h3><p>延べ <strong>30,000</strong> 件以上</p></div>
+        <div class="stat-secondary">
+          <div><p>約 <strong>20</strong> 年</p><p>支援経験</p></div>
+          <div><p><strong>3</strong>つの専門資格</p><ul><li>臨床心理士</li><li>言語聴覚士</li><li>公認心理師</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="guide content-section" aria-labelledby="guide-title">
+    <div class="section-inner">
+      <h2 id="guide-title" class="section-title"><span lang="en">GUIDE</span>ご利用案内</h2>
+      <p class="guide-reservation">完全予約制</p>
+      <div class="guide-cards">
+        <article class="guide-card">
+          <img loading="lazy" decoding="async" src="images/guide-in-person.webp" width="200" height="133" alt="">
+          <div class="guide-card-title"><h3>対面相談</h3><p>直接お会いしての<br class="small-only">カウンセリング</p></div>
+          <p class="guide-price">50分 / <strong>4,000</strong> 円</p>
+          <p class="guide-card-detail">主にレンタルスペースを利用します。詳しい場所はご予約時にお伝えいたします。</p>
+        </article>
+        <article class="guide-card">
+          <img loading="lazy" decoding="async" src="images/guide-online.webp" width="200" height="133" alt="">
+          <div class="guide-card-title"><h3>オンライン相談</h3><p>ご自宅から受けられる<br class="small-only">カウンセリング</p></div>
+          <p class="guide-price">40分 / <strong>4,000</strong> 円<small>（10分あたり1,000円）</small></p>
+          <p class="guide-card-detail guide-card-detail--online">オンライン相談はZoomを使用して行います。</p>
+        </article>
+      </div>
+      <p class="guide-note">＊お支払いは現金かPayPayでお願いいたします。</p>
+
+
+      <section class="flow" aria-labelledby="flow-title">
+        <h3 id="flow-title">ご利用の流れ</h3>
+        <p class="flow-intro">ご予約の前に、<a href="#usage-notes">ご利用にあたって</a>を<br class="small-only">必ずご確認ください。</p>
+        <ol class="flow-steps">
+          <li><div class="flow-icon"><img loading="lazy" decoding="async" src="images/flow-reservation.webp" width="190" height="180" alt=""></div><div class="flow-step-content"><span class="flow-step-label" lang="en">STEP 01</span><h4>ご予約</h4><p><a href="#contact">お問い合わせフォーム</a>または公式LINEよりお知らせください。</p></div></li>
+          <li><div class="flow-icon"><img loading="lazy" decoding="async" src="images/flow-schedule.webp" width="180" height="180" alt=""></div><div class="flow-step-content"><span class="flow-step-label" lang="en">STEP 02</span><h4>日程の調整</h4><p>空き状況を確認のうえ、24時間以内に折り返しご連絡いたします。</p></div></li>
+          <li><div class="flow-icon"><img loading="lazy" decoding="async" src="images/flow-counseling.webp" width="180" height="180" alt=""></div><div class="flow-step-content"><span class="flow-step-label" lang="en">STEP 03</span><h4>カウンセリング</h4><p>お一人おひとりのペースに合わせてお話を伺います。</p></div></li>
+        </ol>
+      </section>
+    </div>
+  </section>
+
+  <section id="usage-notes" class="usage-notes content-section" aria-labelledby="usage-notes-title">
+    <div class="section-inner">
+      <h2 id="usage-notes-title" class="section-title"><span lang="en">IMPORTANT INFORMATION</span>ご利用にあたって</h2>
+      <p class="usage-intro">ご予約の前に、以下の内容をご確認ください。</p>
+      <div class="usage-cards">
+        <article class="usage-card">
+          <h3>
+            <svg class="usage-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H6a2 2 0 0 0-2 2v13a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V7a2 2 0 0 0-2-2h-3"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M8 11.5h8m-8 4h6"/></svg>
+            当相談室での対応について
+          </h3>
+          <p>当ルームは医療機関ではないため、医師による診断・投薬・医療行為は行っておりません。</p>
+          <p>現在精神科・心療内科等に通院中の方は、<br class="small-only">主治医の許可を得たうえで<br class="small-only">お申し込みください。</p>
+          <p>また、緊急性の高い症状（自傷他害のおそれがある場合など）や、当ルームでの支援が適切でないと判断した場合は、専門の医療機関等をご案内することがございます。</p>
+        </article>
+        <article class="usage-card">
+          <h3>
+            <svg class="usage-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="7" r="3"/><circle cx="17.5" cy="10" r="2.5"/><path d="M3 20v-2a5.5 5.5 0 0 1 11 0v2m2-6a4 4 0 0 1 5 3.9V20"/></svg>
+            未成年の方のご利用について
+          </h3>
+          <p>18歳未満（高校生以下）の方のご利用には、原則として保護者の方の同意が必要です。</p>
+          <p>初回のご予約・ご来談は保護者の方とご一緒にお越しいただくか、事前に保護者様からの同意書のご提出をお願いしております。</p>
+        </article>
+        <article class="usage-card">
+          <h3>
+            <svg class="usage-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 2.5 7.8 7 10 4.5-2.2 7-5.5 7-10V6l-7-3Z"/><rect x="9" y="10" width="6" height="5" rx="1"/><path d="M10.5 10V9a1.5 1.5 0 0 1 3 0v1"/></svg>
+            守秘義務・個人情報の取り扱いについて
+          </h3>
+          <p>ご相談内容や個人情報は、守秘義務に基づき適切に管理いたします。法令に基づく場合や、安全確保のために必要な場合などを除き、ご本人の同意なく第三者に開示することはありません。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq content-section" aria-labelledby="faq-title">
+    <div class="section-inner">
+      <h2 id="faq-title" class="section-title"><span lang="en">FAQ</span>よくあるご質問</h2>
+      <p class="faq-intro">ご利用にあたり、よくいただくご質問をまとめました。</p>
+      <div class="faq-list">
+        <details class="faq-item" name="site-faq">
+          <summary>初めてでも相談できますか？</summary>
+          <div class="faq-answer"><p>はい、初めての方もご利用いただけます。<br class="large-only">うまくお話しできるか不安な方も、ご自身のペースでゆっくりお話しください。</p></div>
+        </details>
+        <details class="faq-item" name="site-faq">
+          <summary>どのような悩みを相談できますか？</summary>
+          <div class="faq-answer"><p>日々の不安やストレス、人間関係、子育て、ことばやコミュニケーションに関するお悩みなど、幅広いご相談に対応しています。<br class="large-only">お悩みがうまく整理できていなくても、お気軽にご相談ください。</p></div>
+        </details>
+        <details class="faq-item" name="site-faq">
+          <summary>オンライン相談はどのように行いますか？</summary>
+          <div class="faq-answer"><p>オンライン相談はZoomを使用して行います。ご自宅など、落ち着いてお話しできる環境からご利用いただけます。</p></div>
+        </details>
+        <details class="faq-item" name="site-faq">
+          <summary>予約の変更やキャンセルはできますか？</summary>
+          <div class="faq-answer"><p>ご予約の変更やキャンセルをご希望の場合は、お早めにご連絡ください。<br class="large-only">詳しい変更・キャンセルの取り扱いについては、ご予約時にご案内いたします。</p></div>
+        </details>
+        <details class="faq-item" name="site-faq">
+          <summary>対面相談はどこで行いますか？</summary>
+          <div class="faq-answer"><p>主にレンタルスペースを利用しています。<br class="large-only">詳しい場所はご予約時に<span class="faq-answer-ending">お伝えいたします。</span></p></div>
+        </details>
+        <details class="faq-item" name="site-faq">
+          <summary>未成年でも相談できますか？</summary>
+          <div class="faq-answer"><p>原則として保護者の方の同意が必要です。詳しくは「<a href="#usage-notes">ご利用にあたって</a>」をご確認ください。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact content-section" aria-labelledby="contact-title">
+    <div class="section-inner contact-grid">
+      <div class="contact-intro">
+        <h2 id="contact-title" class="section-title"><span lang="en">CONTACT</span>ご予約・<br class="large-only">お問い合わせ</h2>
+        <p class="section-lead">小さなお悩みも<br>どうぞお気軽に。</p>
+        <p>ご予約やご質問は、<br>フォームまたはLINEより<br class="small-only">ご連絡ください。</p>
+        <div class="contact-reservation">
+          <p class="reservation-badge">完全予約制</p>
+          <p>空き状況を確認のうえ、24時間以内に折り返しご連絡いたします。</p>
+        </div>
+        <button class="site-line" type="button" disabled aria-label="LINEで予約する（リンク未設定）"><img src="images/line.svg" width="32" height="32" alt="">LINEで予約する</button>
+        <section class="contact-hours" aria-labelledby="contact-hours-title">
+          <h3 id="contact-hours-title">営業時間</h3>
+          <table aria-labelledby="contact-hours-title">
+            <thead>
+              <tr><th scope="col">時間帯</th><th scope="col" abbr="月曜日">月</th><th scope="col" abbr="火曜日">火</th><th scope="col" abbr="水曜日">水</th><th scope="col" abbr="木曜日">木</th><th scope="col" abbr="金曜日">金</th><th scope="col" abbr="土曜日">土</th><th scope="col" abbr="日曜日">日</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">9:00〜13:00</th><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>―</td></tr>
+              <tr><th scope="row">16:00〜20:00</th><td>○</td><td>○</td><td>―</td><td>○</td><td>○</td><td>―</td><td>―</td></tr>
+            </tbody>
+          </table>
+          <p>休業日：日曜日・祝日</p>
+        </section>
+        <img loading="lazy" decoding="async" class="contact-art" src="images/hamster.png" width="360" height="435" alt="">
+      </div>
+      <form class="contact-form" id="contact-form" method="post" autocomplete="off" aria-describedby="contact-demo-note">
+        <h3>フォームでのご予約・お問い合わせ</h3>
+        <p class="contact-demo-note" id="contact-demo-note">※ 制作実績紹介用の<span>デモサイトです。</span><br class="small-only">実際のご予約・<span>お問い合わせはできません。</span><br>入力内容の確認のみ行います。<br class="small-only">送信・保存は行いません。</p>
+        <div class="form-field">
+          <label for="contact-name">お名前 <span class="field-required">必須</span></label>
+          <input id="contact-name" name="name" autocomplete="off" placeholder="例）山田 花子" maxlength="100" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-email">メールアドレス <span class="field-required">必須</span></label>
+          <input id="contact-email" name="email" type="email" autocomplete="off" placeholder="例）mail@example.com" required>
+        </div>
+        <fieldset class="form-field">
+          <legend>お問い合わせ種別 <span class="field-required">必須</span></legend>
+          <div class="form-options">
+            <label><input type="radio" name="inquiry" value="booking" required>ご予約</label>
+            <label><input type="radio" name="inquiry" value="other">その他のご相談・お問い合わせ</label>
+          </div>
+        </fieldset>
+        <fieldset class="form-field">
+          <legend>ご希望の相談方法 <span class="field-optional">任意項目</span></legend>
+          <div class="form-options">
+            <label><input type="radio" name="consultation-method" value="in-person">対面</label>
+            <label><input type="radio" name="consultation-method" value="online">オンライン</label>
+            <label><input type="radio" name="consultation-method" value="undecided">未定</label>
+          </div>
+        </fieldset>
+        <fieldset class="form-field contact-dates">
+          <legend>ご希望日時 <span class="field-optional">任意項目</span></legend>
+          <div class="contact-date-fields">
+            <fieldset class="contact-date-choice" data-booking-choice>
+              <legend>第1希望日時</legend>
+              <div class="contact-date-controls">
+                <div class="form-field">
+                  <span id="contact-date-first-label">日付</span>
+                  <button type="button" class="booking-date-button" aria-labelledby="contact-date-first-label contact-date-first-display" aria-haspopup="dialog" aria-describedby="contact-date-first-error" disabled><span id="contact-date-first-display">日付を選択</span></button>
+                  <input name="preferred-date-first" type="hidden">
+                </div>
+                <div class="form-field">
+                  <label for="contact-time-first">時間</label>
+                  <select id="contact-time-first" name="preferred-time-first" aria-describedby="contact-date-first-error" disabled><option value="">時間を選択</option></select>
+                </div>
+              </div>
+              <p class="booking-field-error" id="contact-date-first-error" aria-live="polite"></p>
+            </fieldset>
+            <fieldset class="contact-date-choice" data-booking-choice>
+              <legend>第2希望日時</legend>
+              <div class="contact-date-controls">
+                <div class="form-field">
+                  <span id="contact-date-second-label">日付</span>
+                  <button type="button" class="booking-date-button" aria-labelledby="contact-date-second-label contact-date-second-display" aria-haspopup="dialog" aria-describedby="contact-date-second-error" disabled><span id="contact-date-second-display">日付を選択</span></button>
+                  <input name="preferred-date-second" type="hidden">
+                </div>
+                <div class="form-field">
+                  <label for="contact-time-second">時間</label>
+                  <select id="contact-time-second" name="preferred-time-second" aria-describedby="contact-date-second-error" disabled><option value="">時間を選択</option></select>
+                </div>
+              </div>
+              <p class="booking-field-error" id="contact-date-second-error" aria-live="polite"></p>
+            </fieldset>
+            <fieldset class="contact-date-choice" data-booking-choice>
+              <legend>第3希望日時</legend>
+              <div class="contact-date-controls">
+                <div class="form-field">
+                  <span id="contact-date-third-label">日付</span>
+                  <button type="button" class="booking-date-button" aria-labelledby="contact-date-third-label contact-date-third-display" aria-haspopup="dialog" aria-describedby="contact-date-third-error" disabled><span id="contact-date-third-display">日付を選択</span></button>
+                  <input name="preferred-date-third" type="hidden">
+                </div>
+                <div class="form-field">
+                  <label for="contact-time-third">時間</label>
+                  <select id="contact-time-third" name="preferred-time-third" aria-describedby="contact-date-third-error" disabled><option value="">時間を選択</option></select>
+                </div>
+              </div>
+              <p class="booking-field-error" id="contact-date-third-error" aria-live="polite"></p>
+            </fieldset>
+          </div>
+          <p class="booking-date-note">※ご希望日時は予約の確定ではございません。<br class="small-only">空き状況を確認のうえ、ご連絡いたします。</p>
+        </fieldset>
+        <div class="form-field">
+          <label for="contact-message">お問い合わせ内容 <span class="field-required">必須</span></label>
+          <textarea id="contact-message" name="message" placeholder="ご相談内容やご要望など、差し支えない範囲でご記入ください。" required></textarea>
+        </div>
+        <div class="form-consent">
+          <input id="contact-consent" type="checkbox" name="privacy-consent" aria-labelledby="contact-consent-label" required>
+          <span id="contact-consent-label"><a class="policy-link" href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a><label for="contact-consent">に同意する</label></span>
+        </div>
+        <button class="site-button form-submit" type="submit">入力内容を確認する</button>
+        <p class="form-status" role="status"></p>
+        <section class="booking-confirmation" aria-labelledby="booking-confirmation-title" hidden>
+          <h4 id="booking-confirmation-title" tabindex="-1">ご希望日時の確認</h4>
+        </section>
+      </form>
+      <dialog class="booking-calendar" id="booking-calendar" aria-labelledby="booking-calendar-title">
+        <h3 id="booking-calendar-title">希望日を選択</h3>
+        <div class="booking-month-nav">
+          <button type="button" class="booking-prev" aria-label="前の月">‹</button>
+          <strong class="booking-month-label" aria-live="polite"></strong>
+          <button type="button" class="booking-next" aria-label="次の月">›</button>
+        </div>
+        <table class="booking-month" aria-labelledby="booking-calendar-title">
+          <thead><tr><th scope="col">日</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th></tr></thead>
+        </table>
+        <p class="booking-calendar-note">グレーの日付は選択できません。</p>
+        <p class="booking-calendar-limit"></p>
+        <div class="booking-calendar-actions">
+          <button type="button" class="booking-clear">日付をクリア</button>
+          <button type="button" class="booking-close">閉じる</button>
+        </div>
+      </dialog>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner">
+    <a class="footer-brand" href="#top"><strong>こころとことばの相談室 オリーブノキ</strong><span lang="en">Counseling Room</span></a>
+    <div class="footer-links">
+      <nav aria-label="フッターナビゲーション">
+        <a href="#consultation">ご相談内容</a>
+        <a href="#profile">プロフィール</a>
+        <a href="#guide">ご利用案内</a>
+        <a href="#faq">よくあるご質問</a>
+      </nav>
+    </div>
+    <div class="footer-legal">
+      <a class="policy-link" href="privacy.html">プライバシーポリシー</a>
+      <p class="footer-demo-notice">本サイトは制作実績紹介用のデモサイトです。</p>
+      <small lang="en">© 2026 Counseling Room.</small>
+    </div>
+  </div>
+</footer>
+<a class="back-to-top" href="#top" aria-label="ページの先頭へ戻る" inert>
+  <span lang="en">TOP</span>
+</a>
+</body>
+</html>

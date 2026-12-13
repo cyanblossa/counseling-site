@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 34" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wash" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#DCE5D2" stop-opacity="0"/>
+      <stop offset=".045" stop-color="#DCE5D2" stop-opacity=".76"/>
+      <stop offset=".14" stop-color="#DCE5D2"/>
+      <stop offset=".36" stop-color="#DCE5D2"/>
+      <stop offset=".55" stop-color="#C8D7BB" stop-opacity=".85"/>
+      <stop offset=".73" stop-color="#DCE5D2"/>
+      <stop offset=".93" stop-color="#DCE5D2" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#DCE5D2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pigment" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#C8D7BB" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#C8D7BB" stop-opacity=".14"/>
+      <stop offset=".52" stop-color="#DCE5D2" stop-opacity=".05"/>
+      <stop offset=".73" stop-color="#C8D7BB" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#C8D7BB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wash)" opacity=".4" d="M0 23C21 20 43 16 66 15C95 13 129 15 161 14C201 14 239 10 271 8C308 6 338 7 360 2C351 8.8 329 13.78 302 16.62C269 21.37 237 25.86 201 28.15C165 30.18 131 27.95 97 27.48C59 28.65 25 28.55 0 23Z"/>
+  <path fill="url(#wash)" d="M1 23C24 20 47 17 72 17C103 15 127 17 161 16C201 16 239 12 273 10C309 8 339 8 359 3C347 11.02 326 13.89 302 15.62C269 20.37 238 24.85 202 26.15C166 28.18 131 25.95 98 26.5C60 26.68 27 27.63 1 23.19Z"/>
+  <path fill="url(#pigment)" d="M1 23C26 23 45 21 72 21C104 19 129 21 162 20C203 21 235 16 268 14C307 12 336 10 359 3C346 10.66 324 14.21 300 15.66C265 19.13 236 23.4 200 24.57C163 26.58 131 25.45 98 25.17C58 26.62 26 26.99 1 23.12Z"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 34" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wash" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#DCE5D2" stop-opacity="0"/>
+      <stop offset=".045" stop-color="#DCE5D2" stop-opacity=".76"/>
+      <stop offset=".14" stop-color="#DCE5D2"/>
+      <stop offset=".36" stop-color="#DCE5D2"/>
+      <stop offset=".55" stop-color="#C8D7BB" stop-opacity=".85"/>
+      <stop offset=".73" stop-color="#DCE5D2"/>
+      <stop offset=".93" stop-color="#DCE5D2" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#DCE5D2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pigment" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#C8D7BB" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#C8D7BB" stop-opacity=".14"/>
+      <stop offset=".52" stop-color="#DCE5D2" stop-opacity=".05"/>
+      <stop offset=".73" stop-color="#C8D7BB" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#C8D7BB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wash)" opacity=".4" d="M0 24C11 21 22 15 36 14C52 13 63 15 78 13C96 11 108 9 120 3C115 12.12 104 17.34 88 22.46C71 28.09 54 29.17 36 27.66C20 27.68 9 28.63 0 24Z"/>
+  <path fill="url(#wash)" d="M1 24C13 21 24 17 37 16C52 15 65 17 79 15C96 13 106 10 119 4C112 13.51 103 17.43 88 21.46C71 26.09 55 27.18 37 25.7C20 26.68 10 26.74 1 24.39Z"/>
+  <path fill="url(#pigment)" d="M1 24C15 23 25 21 39 20C54 19 63 21 78 18C95 15 110 11 119 4C112 12.94 103 16.5 89 21.11C73 24.5 61 24.6 46 24.49C28 26 14 26.33 1 24.24Z"/>
+</svg>
