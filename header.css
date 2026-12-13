@@ -496,7 +496,14 @@ main .site-button, .site-footer .site-button { background: var(--green); color: 
   .profile-flexible { white-space: normal; }
   .profile-message { margin-block-start: 64px; padding: 0; }
   .profile-message .script-title { font-size: 23px; margin-inline-start: 10%; }
-  .profile-message p { margin-block-start: 16px; font-size: 13px; line-height: 1.75; }
+  .profile-message p {
+    margin-block-start: 16px;
+    font-size: 13px;
+    line-height: 1.75;
+    word-break: normal;
+    text-wrap: wrap;
+    line-break: strict;
+  }
 
   .profile { padding-block-end: 44px; }
   .profile-stats { display: block; inline-size: min(100% - 40px, 540px); margin: 28px auto 0; }
@@ -950,6 +957,14 @@ main .site-button, .site-footer .site-button { background: var(--green); color: 
     inline-size: 44px;
     block-size: 44px;
     font-size: 10px;
+  }
+}
+/* Keep TOP clear of the area reclaimed when mobile browser controls retract. */
+@media (max-width: 767px) and (pointer: coarse) {
+  @supports (height: 100dvh) and (height: 100svh) {
+    .back-to-top {
+      bottom: calc(48px + env(safe-area-inset-bottom, 0px) + clamp(0px, 100dvh - 100svh, 64px));
+    }
   }
 }
 @media (prefers-reduced-motion: reduce) {
